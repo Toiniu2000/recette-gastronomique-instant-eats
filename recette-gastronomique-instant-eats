@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instant Eats - Risotto aux Champignons Sauvages</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial Rounded MT Bold', 'Helvetica Neue', sans-serif;
+      background-color: #FFEEE9;
+      color: #2D1C1C;
+      padding: 10vh 8vw;
+      line-height: 1.8;
+    }
+
+    .title {
+      font-size: 3.2em;
+      color: #34C88A;
+      font-weight: bold;
+      text-shadow: 0 0 12px #b4f5dd;
+      margin-bottom: 5vh;
+    }
+
+    .platforms {
+      font-size: 1.2em;
+      color: #34C88A;
+      margin-bottom: 10vh;
+    }
+
+    .card {
+      background-color: #FFF3F1;
+      border-radius: 40px;
+      padding: 8vh 6vw;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    .section, .step {
+      margin-bottom: 6vh;
+      font-size: 1.25em;
+    }
+
+    .highlight {
+      background-color: #FFE0D6;
+      border-left: 8px solid #34C88A;
+      padding: 3vh 4vw;
+      border-radius: 30px;
+      margin-bottom: 6vh;
+      font-size: 1.1em;
+    }
+
+    .funfact {
+     
